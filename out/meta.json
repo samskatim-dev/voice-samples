@@ -1,0 +1,47 @@
+{
+ "text": "ماذا لو سمعت أفكار الناس؟\nجرّبتها بالمدرسة...\nكلّن عم يفكّروا بالفطور!\nإلّا واحد... عم يفكّر بشي غريب.\nخمّن شو عم يفكّر فيه؟",
+ "voices": [
+  {
+   "file": "01-male-lebanese-rami.mp3",
+   "voice": "ar-LB-RamiNeural",
+   "dialect": "لبناني",
+   "ok": true,
+   "bytes": 101232
+  },
+  {
+   "file": "02-male-syrian-laith.mp3",
+   "voice": "ar-SY-LaithNeural",
+   "dialect": "سوري",
+   "ok": true,
+   "bytes": 82080
+  },
+  {
+   "file": "03-male-jordanian-taim.mp3",
+   "voice": "ar-JO-TaimNeural",
+   "dialect": "أردني",
+   "ok": true,
+   "bytes": 91152
+  },
+  {
+   "file": "04-male-saudi-hamed.mp3",
+   "voice": "ar-SA-HamedNeural",
+   "dialect": "سعودي",
+   "ok": true,
+   "bytes": 96192
+  },
+  {
+   "file": "05-male-egyptian-shakir.mp3",
+   "voice": "ar-EG-ShakirNeural",
+   "dialect": "مصري",
+   "ok": true,
+   "bytes": 92304
+  },
+  {
+   "file": "06-male-kuwaiti-fahed.mp3",
+   "voice": "ar-KW-FahedNeural",
+   "dialect": "كويتي",
+   "ok": true,
+   "bytes": 91584
+  }
+ ]
+}
