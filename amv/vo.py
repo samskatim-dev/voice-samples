@@ -4,7 +4,7 @@ import edge_tts
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 VOICE = "ar-LB-RamiNeural"
-RATE = "+0%"
+RATE = "+15%"
 
 LINES = [
     ("line1", "مَحَلَّك عَم بِيبيع، بَس ما حَدا بِلاقيه؟"),
