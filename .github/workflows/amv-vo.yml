@@ -1,0 +1,36 @@
+name: amv-vo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/amv-vo.yml
+      - amv/vo.py
+
+permissions:
+  contents: write
+
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install edge-tts
+        run: pip install edge-tts
+      - name: Synthesize Arabic VO lines
+        run: python3 amv/vo.py
+      - name: Commit VO
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add amv/out
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "amv test: VO lines (edge-tts ar-LB-RamiNeural)"
+            git push
+          fi
